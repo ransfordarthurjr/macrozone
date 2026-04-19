@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "55f928a8-3e72-42fa-b286-595012d58242"
+      }
+    },
+    "owner": "ransford.arthur.jr"
   }
 }
